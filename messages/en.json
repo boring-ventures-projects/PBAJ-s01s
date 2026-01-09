@@ -1,0 +1,239 @@
+{
+  "navigation": {
+    "home": "Home",
+    "about": {
+      "main": "About Us",
+      "whoWeAre": "Who We Are",
+      "ourTeam": "Our Team",
+      "transparency": "Transparency"
+    },
+    "programs": "Programs",
+    "resources": {
+      "main": "Resources"
+    },
+    "news": "News",
+    "opinions": "Opinions",
+    "media": {
+      "main": "Media",
+      "news": "News",
+      "opinions": "Opinions"
+    },
+    "contact": "Contact",
+    "donate": "Donate",
+    "language": "Language"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "cancel": "Cancel",
+    "save": "Save",
+    "edit": "Edit",
+    "delete": "Delete",
+    "view": "View",
+    "download": "Download",
+    "search": "Search",
+    "filter": "Filter",
+    "sort": "Sort",
+    "previous": "Previous",
+    "next": "Next",
+    "readMore": "Read more",
+    "showLess": "Show less"
+  },
+  "homepage": {
+    "title": "Plataforma Boliviana",
+    "subtitle": "Building a more just and inclusive future",
+    "hero.title": "Transforming Bolivia through Education and Development",
+    "hero.subtitle": "We work to create a more just and prosperous future for all Bolivians.",
+    "hero.cta": "Discover our programs",
+    "statistics": "Our Impact",
+    "latestNews": "Latest News",
+    "news.viewAll": "View all news",
+    "featuredPrograms": "Featured Programs",
+    "programs.viewAll": "View all programs",
+    "library.title": "Libreria Digital",
+    "library.viewAll": "View complete library",
+    "cta.title": "Want to be part of the change?",
+    "cta.description": "Your contribution can transform lives. Join our mission.",
+    "cta.donate": "Donate Now",
+    "cta.volunteer": "Volunteer"
+  },
+  "about": {
+    "title": "About Us",
+    "ourMission": "Our Mission",
+    "ourVision": "Our Vision",
+    "ourValues": "Our Values",
+    "team": "Our Team",
+    "organizationalStructure": "Organizational Structure"
+  },
+  "programs": {
+    "title": "Our Programs",
+    "filterByType": "Filter by type",
+    "filterByStatus": "Filter by status",
+    "allPrograms": "All programs",
+    "active": "Active",
+    "completed": "Completed",
+    "planning": "Planning"
+  },
+  "news": {
+    "title": "News and Campaigns",
+    "categories": "Categories",
+    "publishedOn": "Published on",
+    "author": "Author",
+    "relatedNews": "Related News"
+  },
+  "opinions": {
+    "title": "Opinions and Analysis",
+    "categories": "Categories",
+    "publishedOn": "Published on",
+    "author": "Author",
+    "relatedOpinions": "Related Opinions"
+  },
+  "library": {
+    "title": "Digital Library",
+    "publications": "Publications",
+    "reports": "Reports",
+    "research": "Research",
+    "guides": "Guides",
+    "fileSize": "File size",
+    "publishDate": "Publish date",
+    "downloads": "Downloads"
+  },
+  "gallery": {
+    "title": "Multimedia Gallery",
+    "photos": "Photos",
+    "videos": "Videos",
+    "viewAll": "View all"
+  },
+  "contact": {
+    "title": "Contact",
+    "getInTouch": "Get in touch",
+    "name": "Name",
+    "email": "Email",
+    "subject": "Subject",
+    "message": "Message",
+    "send": "Send",
+    "address": "Address",
+    "phone": "Phone",
+    "followUs": "Follow us"
+  },
+  "donate": {
+    "title": "Donate",
+    "supportOurWork": "Support Our Work",
+    "makeADonation": "Make a Donation",
+    "bankDetails": "Bank Details"
+  },
+  "admin": {
+    "dashboard": "Admin Dashboard",
+    "contentManagement": "Content Management",
+    "createNew": "Create New",
+    "manageNews": "Manage News",
+    "managePrograms": "Manage Programs",
+    "manageLibrary": "Manage Library",
+    "mediaManager": "Media Manager",
+    "settings": "Settings"
+  },
+  "footer": {
+    "about": "About",
+    "programs": "Programs",
+    "resources": "Resources",
+    "contact": "Contact",
+    "social": "Follow Us",
+    "newsletter": "Newsletter",
+    "newsletter.placeholder": "Your email",
+    "newsletter.subscribe": "Subscribe",
+    "rights": "All rights reserved",
+    "mission": "We work for a more just and inclusive future for Bolivia.",
+    "quickLinks": "Quick Links",
+    "socialMedia": "Social Media",
+    "address": "Address",
+    "phone": "Phone",
+    "email": "Email"
+  },
+  "pages": {
+    "whoWeAre": {
+      "title": "Who We Are",
+      "hero.title": "Know Our Story",
+      "hero.subtitle": "An organization committed to Bolivia's sustainable development.",
+      "mission.title": "Our Mission",
+      "vision.title": "Our Vision",
+      "values.title": "Our Values",
+      "history.title": "Our History",
+      "impact.title": "Our Impact"
+    },
+    "team": {
+      "title": "Our Team",
+      "hero.title": "The People Behind the Change",
+      "hero.subtitle": "Meet our team of committed professionals.",
+      "leadership": "Leadership",
+      "staff": "Staff",
+      "advisors": "Advisors",
+      "volunteers": "Volunteers"
+    },
+    "transparency": {
+      "title": "Transparency",
+      "hero.title": "Accountability",
+      "hero.subtitle": "Our commitment to transparency and responsibility.",
+      "annualReports": "Annual Reports",
+      "financialStatements": "Financial Statements",
+      "policies": "Policies",
+      "governance": "Governance"
+    },
+    "multimedia": {
+      "title": "Multimedia Center",
+      "hero.title": "Visual Gallery",
+      "hero.subtitle": "Explore our multimedia content.",
+      "photos": "Photographs",
+      "videos": "Videos",
+      "infographics": "Infographics",
+      "podcasts": "Podcasts"
+    },
+    "blog": {
+      "title": "Blog & Opinion",
+      "hero.title": "Perspectives and Analysis",
+      "hero.subtitle": "Reflections on Bolivia's development.",
+      "opinions": "Opinions",
+      "analysis": "Analysis",
+      "reflections": "Reflections",
+      "interviews": "Interviews"
+    }
+  },
+  "pages": {
+    "programs": {
+      "title": "Programs",
+      "allPrograms": "All Programs",
+      "featuredPrograms": "Featured Programs"
+    },
+    "resources": {
+      "title": "Resources",
+      "allResources": "All Resources",
+      "featuredResources": "Featured Resources"
+    },
+    "news": {
+      "title": "News",
+      "allNews": "All News",
+      "featuredNews": "Featured News"
+    },
+    "opinions": {
+      "title": "Opinions",
+      "subtitle": "Analysis, commentary and perspectives on Bolivia's development",
+      "allOpinions": "All Opinions",
+      "featuredOpinions": "Featured Opinions",
+      "features": {
+        "analysis": "Analysis",
+        "commentary": "Commentary",
+        "perspectives": "Perspectives"
+      }
+    },
+    "contact": {
+      "title": "Contact",
+      "getInTouch": "Get in touch"
+    },
+    "about": {
+      "title": "About Us"
+    },
+    "donate": {
+      "title": "Donate"
+    }
+  }
+}

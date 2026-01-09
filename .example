@@ -1,0 +1,15 @@
+# Supabase Project Settings
+NEXT_PUBLIC_SUPABASE_URL=your-project-url
+NEXT_PUBLIC_SUPABASE_ANON_KEY=your-anon-key
+
+# Database URLs
+# Use connection pooling URL for DATABASE_URL
+DATABASE_URL="postgresql://postgres.[YOUR-PROJECT-REF]:[YOUR-PASSWORD]@aws-0-[YOUR-REGION].pooler.supabase.com:6543/postgres?pgbouncer=true"
+# Use direct connection URL for migrations
+DIRECT_URL="postgresql://postgres.[YOUR-PROJECT-REF]:[YOUR-PASSWORD]@aws-0-[YOUR-REGION].pooler.supabase.com:5432/postgres"
+
+ENABLE_AUTO_TRANSLATION=true
+LIBRETRANSLATE_URL=https://libretranslate.org
+
+# Storage
+NEXT_PUBLIC_SUPABASE_STORAGE_BUCKET=avatars 

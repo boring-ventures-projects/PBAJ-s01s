@@ -1,0 +1,239 @@
+{
+  "navigation": {
+    "home": "Inicio",
+    "about": {
+      "main": "Nosotros",
+      "whoWeAre": "Quiénes Somos",
+      "ourTeam": "Nuestro Equipo",
+      "transparency": "Transparencia"
+    },
+    "programs": "Programas",
+    "resources": {
+      "main": "Recursos"
+    },
+    "news": "Noticias",
+    "opinions": "Opiniones",
+    "media": {
+      "main": "Medios",
+      "news": "Noticias",
+      "opinions": "Opiniones"
+    },
+    "contact": "Contacto",
+    "donate": "Donar",
+    "language": "Idioma"
+  },
+  "common": {
+    "loading": "Cargando...",
+    "error": "Error",
+    "success": "Éxito",
+    "cancel": "Cancelar",
+    "save": "Guardar",
+    "edit": "Editar",
+    "delete": "Eliminar",
+    "view": "Ver",
+    "download": "Descargar",
+    "search": "Buscar",
+    "filter": "Filtrar",
+    "sort": "Ordenar",
+    "previous": "Anterior",
+    "next": "Siguiente",
+    "readMore": "Leer más",
+    "showLess": "Mostrar menos"
+  },
+  "homepage": {
+    "title": "Plataforma Boliviana",
+    "subtitle": "Construyendo un futuro más justo e inclusivo",
+    "hero.title": "Transformando Bolivia a través de la Educación y el Desarrollo",
+    "hero.subtitle": "Trabajamos para crear un futuro más justo y próspero para todos los bolivianos.",
+    "hero.cta": "Conoce nuestros programas",
+    "statistics": "Nuestro Impacto",
+    "latestNews": "Últimas Noticias",
+    "news.viewAll": "Ver todas las noticias",
+    "featuredPrograms": "Programas Destacados",
+    "programs.viewAll": "Ver todos los programas",
+    "library.title": "Libreria Digital",
+    "library.viewAll": "Ver biblioteca completa",
+    "cta.title": "¿Quieres ser parte del cambio?",
+    "cta.description": "Tu contribución puede transformar vidas. Únete a nuestra misión.",
+    "cta.donate": "Donar Ahora",
+    "cta.volunteer": "Ser Voluntario"
+  },
+  "about": {
+    "title": "Acerca de Nosotros",
+    "ourMission": "Nuestra Misión",
+    "ourVision": "Nuestra Visión",
+    "ourValues": "Nuestros Valores",
+    "team": "Nuestro Equipo",
+    "organizationalStructure": "Estructura Organizacional"
+  },
+  "programs": {
+    "title": "Nuestros Programas",
+    "filterByType": "Filtrar por tipo",
+    "filterByStatus": "Filtrar por estado",
+    "allPrograms": "Todos los programas",
+    "active": "Activo",
+    "completed": "Completado",
+    "planning": "Planificación"
+  },
+  "news": {
+    "title": "Noticias y Campañas",
+    "categories": "Categorías",
+    "publishedOn": "Publicado el",
+    "author": "Autor",
+    "relatedNews": "Noticias Relacionadas"
+  },
+  "opinions": {
+    "title": "Opiniones y Análisis",
+    "categories": "Categorías",
+    "publishedOn": "Publicado el",
+    "author": "Autor",
+    "relatedOpinions": "Opiniones Relacionadas"
+  },
+  "library": {
+    "title": "Biblioteca Digital",
+    "publications": "Publicaciones",
+    "reports": "Informes",
+    "research": "Investigaciones",
+    "guides": "Guías",
+    "fileSize": "Tamaño del archivo",
+    "publishDate": "Fecha de publicación",
+    "downloads": "Descargas"
+  },
+  "gallery": {
+    "title": "Galería Multimedia",
+    "photos": "Fotos",
+    "videos": "Videos",
+    "viewAll": "Ver todo"
+  },
+  "contact": {
+    "title": "Contacto",
+    "getInTouch": "Ponte en contacto",
+    "name": "Nombre",
+    "email": "Correo electrónico",
+    "subject": "Asunto",
+    "message": "Mensaje",
+    "send": "Enviar",
+    "address": "Dirección",
+    "phone": "Teléfono",
+    "followUs": "Síguenos"
+  },
+  "donate": {
+    "title": "Donar",
+    "supportOurWork": "Apoya Nuestro Trabajo",
+    "makeADonation": "Hacer una Donación",
+    "bankDetails": "Detalles Bancarios"
+  },
+  "admin": {
+    "dashboard": "Panel de Administración",
+    "contentManagement": "Gestión de Contenido",
+    "createNew": "Crear Nuevo",
+    "manageNews": "Gestionar Noticias",
+    "managePrograms": "Gestionar Programas",
+    "manageLibrary": "Gestionar Biblioteca",
+    "mediaManager": "Gestor de Medios",
+    "settings": "Configuración"
+  },
+  "footer": {
+    "about": "Acerca de",
+    "programs": "Programas",
+    "resources": "Recursos",
+    "contact": "Contacto",
+    "social": "Síguenos",
+    "newsletter": "Boletín",
+    "newsletter.placeholder": "Tu email",
+    "newsletter.subscribe": "Suscribirse",
+    "rights": "Todos los derechos reservados",
+    "mission": "Trabajamos por un futuro más justo e inclusivo para Bolivia.",
+    "quickLinks": "Enlaces Rápidos",
+    "socialMedia": "Redes Sociales",
+    "address": "Dirección",
+    "phone": "Teléfono",
+    "email": "Email"
+  },
+  "pages": {
+    "whoWeAre": {
+      "title": "Quiénes Somos",
+      "hero.title": "Conoce Nuestra Historia",
+      "hero.subtitle": "Una organización comprometida con el desarrollo sostenible de Bolivia.",
+      "mission.title": "Nuestra Misión",
+      "vision.title": "Nuestra Visión",
+      "values.title": "Nuestros Valores",
+      "history.title": "Nuestra Historia",
+      "impact.title": "Nuestro Impacto"
+    },
+    "team": {
+      "title": "Nuestro Equipo",
+      "hero.title": "Las Personas Detrás del Cambio",
+      "hero.subtitle": "Conoce a nuestro equipo de profesionales comprometidos.",
+      "leadership": "Liderazgo",
+      "staff": "Equipo",
+      "advisors": "Consejeros",
+      "volunteers": "Voluntarios"
+    },
+    "transparency": {
+      "title": "Transparencia",
+      "hero.title": "Rendición de Cuentas",
+      "hero.subtitle": "Nuestro compromiso con la transparencia y la responsabilidad.",
+      "annualReports": "Informes Anuales",
+      "financialStatements": "Estados Financieros",
+      "policies": "Políticas",
+      "governance": "Gobernanza"
+    },
+    "multimedia": {
+      "title": "Centro Multimedia",
+      "hero.title": "Galería Visual",
+      "hero.subtitle": "Explora nuestro contenido multimedia.",
+      "photos": "Fotografías",
+      "videos": "Videos",
+      "infographics": "Infografías",
+      "podcasts": "Podcasts"
+    },
+    "blog": {
+      "title": "Blog y Opinión",
+      "hero.title": "Perspectivas y Análisis",
+      "hero.subtitle": "Reflexiones sobre el desarrollo de Bolivia.",
+      "opinions": "Opiniones",
+      "analysis": "Análisis",
+      "reflections": "Reflexiones",
+      "interviews": "Entrevistas"
+    }
+  },
+  "pages": {
+    "programs": {
+      "title": "Programas",
+      "allPrograms": "Todos los Programas",
+      "featuredPrograms": "Programas Destacados"
+    },
+    "resources": {
+      "title": "Recursos",
+      "allResources": "Todos los Recursos",
+      "featuredResources": "Recursos Destacados"
+    },
+    "news": {
+      "title": "Noticias",
+      "allNews": "Todas las Noticias",
+      "featuredNews": "Noticias Destacadas"
+    },
+    "opinions": {
+      "title": "Opiniones",
+      "subtitle": "Análisis, comentarios y perspectivas sobre el desarrollo de Bolivia",
+      "allOpinions": "Todas las Opiniones",
+      "featuredOpinions": "Opiniones Destacadas",
+      "features": {
+        "analysis": "Análisis",
+        "commentary": "Comentarios",
+        "perspectives": "Perspectivas"
+      }
+    },
+    "contact": {
+      "title": "Contacto",
+      "getInTouch": "Ponte en contacto"
+    },
+    "about": {
+      "title": "Acerca de Nosotros"
+    },
+    "donate": {
+      "title": "Donar"
+    }
+  }
+}

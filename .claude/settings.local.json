@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pnpm run:*)",
+      "Bash(pnpm build:*)",
+      "Bash(grep:*)",
+      "Bash(python:*)",
+      "Read(/C:\\Projects\\PBAJ\\src\\components/**)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
